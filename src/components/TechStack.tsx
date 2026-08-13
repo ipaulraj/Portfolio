@@ -13,14 +13,14 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
-  "/images/mysql.webp",
-  "/images/typescript.webp",
-  "/images/javascript.webp",
+  "/Portfolio/images/react2.webp",
+  "/Portfolio/images/next2.webp",
+  "/Portfolio/images/node2.webp",
+  "/Portfolio/images/express.webp",
+  "/Portfolio/images/mongo.webp",
+  "/Portfolio/images/mysql.webp",
+  "/Portfolio/images/typescript.webp",
+  "/Portfolio/images/javascript.webp",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
@@ -199,7 +199,7 @@ const TechStack = () => {
           ))}
         </Physics>
         <Environment
-          files="/models/char_enviorment.hdr"
+          files="/Portfolio/models/char_enviorment.hdr"
           environmentIntensity={0.5}
           environmentRotation={[0, 4, 2]}
         />

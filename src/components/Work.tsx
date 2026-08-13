@@ -52,21 +52,21 @@ const Work = () => {
       title: "Sehat Sevak",
       category: "Pill Reminder for Elders",
       tech: "AI Chat Assistant, Real-time Monitoring, Family Sharing, SOS Service",
-      image: "/images/sehat-sevak.svg",
+      image: "/Portfolio/images/sehat-sevak.svg",
     },
     {
       id: "02",
       title: "AgriTrade",
       category: "AI-Powered Agricultural Market Platform",
       tech: "React, Tailwind CSS, Node.js, Express.js, MongoDB, APIs, AI/ML",
-      image: "/images/agritrade-project.svg",
+      image: "/Portfolio/images/agritrade-project.svg",
     },
     {
       id: "03",
       title: "AI Smart Tools",
       category: "AI SaaS Platform",
       tech: "AI Image Generation, Resume Builder, Video Script Generator, Notes Summarizer",
-      image: "/images/ai-smart-tools.svg",
+      image: "/Portfolio/images/ai-smart-tools.svg",
     },
   ];
 
